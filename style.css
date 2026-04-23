@@ -1,0 +1,31 @@
+* /*Todo o conteúdo*/{
+    box-sizing: border-box; /*Defini o tamamho da caixa*/
+    margin: 0%; /*Espaçamento externo*/
+    padding: 0%; /*Espaçamento interno do border*/
+}
+p{
+    background-color: rgb(0, 0, 0);
+}
+a{
+    background-color: rgb(0, 255, 128)    ;
+}
+#okko{
+    margin: 50px; /*Espaçamento externo*/
+    height: 500px; /*Altura*/
+    padding: 400px; /*Espaçamento interno do border*/
+    width: 700px; /*Largura*/
+    height: 300px; /*Altura*/
+    color: crimson;
+    text-align: center;
+    font-size: 50px;
+    background-color: black;
+    border: solid 77px blue; /*Espaçamento interno do margin*/
+}
+
+#kkkk{
+    width: 500px; /*Largura*/
+    height: 500px; /*Altura*/
+    color: coral;
+    text-align: center;
+    font-size: 50px;
+}
